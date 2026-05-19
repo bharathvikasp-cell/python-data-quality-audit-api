@@ -1,0 +1,5 @@
+order_id,customer,total,status,region
+1001,Asha,125.50,paid,south
+1002,Ravi,,pending,west
+1003,Meera,88.00,paid,
+1003,Meera,88.00,paid,
